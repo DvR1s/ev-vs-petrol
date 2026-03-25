@@ -1,0 +1,142 @@
+.comparison {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
+}
+
+.topControls {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.controlBox {
+  background: #f9fafb;
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 160px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.04);
+}
+
+.controlBox label {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 0.3rem;
+}
+
+.controlBox input {
+  width: 200px;
+  text-align: center;
+  padding: 0.4rem;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin-bottom: 0.3rem;
+}
+
+.controlBox span {
+  font-size: 0.8rem;
+  color: #777;
+}
+
+.tables {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: stretch;
+}
+
+.tables > div {
+  background: #f9fafb;
+  padding: 1rem;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.tables h3 {
+  margin-bottom: 1rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  table-layout: fixed;
+}
+
+th {
+  text-align: left;
+  padding: 0.7rem;
+  background: #f3f4f6;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+td {
+  padding: 0.7rem;
+  border-bottom: 1px solid #eee;
+  font-size: 0.95rem;
+}
+
+th,
+td {
+  padding: 0.55rem 0.6rem;
+  border-bottom: 1px solid #eee;
+  font-size: 0.9rem;
+}
+
+th:first-child,
+td:first-child {
+  width: 40%;
+}
+
+th:nth-child(2),
+td:nth-child(2) {
+  width: 20%;
+}
+
+th:nth-child(3),
+td:nth-child(3) {
+  width: 20%;
+}
+
+th:nth-child(4),
+td:nth-child(4) {
+  width: 20%;
+}
+
+tr {
+  transition: 0.15s;
+}
+
+tr:hover {
+  background: #f1f5f9;
+}
+
+.tables > div:first-child {
+  border-top: 4px solid #3b82f6;
+}
+
+.tables > div:last-child {
+  border-top: 4px solid #ef4444;
+}
+
+.cheapest {
+  background: #dcfce7 !important;
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
+  .tables {
+    grid-template-columns: 1fr;
+  }
+}

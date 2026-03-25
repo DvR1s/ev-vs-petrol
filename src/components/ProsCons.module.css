@@ -1,0 +1,47 @@
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
+}
+
+th {
+  background: #f3f4f6;
+  text-align: left;
+  padding: 1.2rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+td {
+  padding: 1rem 1.2rem;
+  border-bottom: 1px solid #eee;
+}
+
+tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+td:first-child {
+  font-weight: 500;
+}
+
+.badgeElectric {
+  background: #dbeafe;
+  color: #1d4ed8;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.badgePetrol {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}

@@ -77,7 +77,7 @@
 }
 
 @media (max-width: 900px) {
-  .cards{
+  .cards {
     flex-direction: column;
     text-align: center;
   }
